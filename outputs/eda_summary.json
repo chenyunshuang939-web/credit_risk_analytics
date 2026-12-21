@@ -1,0 +1,51 @@
+{
+  "total_applicants": 307511,
+  "total_defaults": 24825,
+  "overall_default_rate": 0.08072881945686496,
+  "days_employed_anomaly_rate": 0.18007160719453938,
+  "bureau_coverage_rate": 0.8568506492450677,
+  "prev_app_coverage_rate": 0.9464929709831518,
+  "installment_coverage_rate": 0.9483985938714388,
+  "chi2_tests": [
+    {
+      "dimension": "合同类型",
+      "column": "name_contract_type",
+      "chi2_p_value": 1.0235150721172847e-65
+    },
+    {
+      "dimension": "年龄分段",
+      "column": "age_band",
+      "chi2_p_value": 0.0
+    },
+    {
+      "dimension": "月供收入比(DTI)",
+      "column": "dti_band",
+      "chi2_p_value": 1.246283884227778e-22
+    },
+    {
+      "dimension": "历史分期逾期情况",
+      "column": "prior_dpd_flag",
+      "chi2_p_value": 1.2139583829806068e-166
+    },
+    {
+      "dimension": "历史申请拒贷情况",
+      "column": "prior_refusal_flag",
+      "chi2_p_value": 1.716938298575183e-226
+    },
+    {
+      "dimension": "外部征信负债率",
+      "column": "bureau_debt_band",
+      "chi2_p_value": 0.0
+    },
+    {
+      "dimension": "学历层次",
+      "column": "name_education_type",
+      "chi2_p_value": 2.4476812052198174e-219
+    },
+    {
+      "dimension": "是否有房产",
+      "column": "flag_own_realty",
+      "chi2_p_value": 0.0006681470317545887
+    }
+  ]
+}

@@ -1,0 +1,94 @@
+{
+  "engine": "postgresql",
+  "data_dir": "data/raw",
+  "eda": {
+    "total_applicants": 307511,
+    "total_defaults": 24825,
+    "overall_default_rate": 0.08072881945686496,
+    "days_employed_anomaly_rate": 0.18007160719453938,
+    "bureau_coverage_rate": 0.8568506492450677,
+    "prev_app_coverage_rate": 0.9464929709831518,
+    "installment_coverage_rate": 0.9483985938714388,
+    "chi2_tests": [
+      {
+        "dimension": "合同类型",
+        "column": "name_contract_type",
+        "chi2_p_value": 1.0235150721172847e-65
+      },
+      {
+        "dimension": "年龄分段",
+        "column": "age_band",
+        "chi2_p_value": 0.0
+      },
+      {
+        "dimension": "月供收入比(DTI)",
+        "column": "dti_band",
+        "chi2_p_value": 1.246283884227778e-22
+      },
+      {
+        "dimension": "历史分期逾期情况",
+        "column": "prior_dpd_flag",
+        "chi2_p_value": 1.2139583829806068e-166
+      },
+      {
+        "dimension": "历史申请拒贷情况",
+        "column": "prior_refusal_flag",
+        "chi2_p_value": 1.716938298575183e-226
+      },
+      {
+        "dimension": "外部征信负债率",
+        "column": "bureau_debt_band",
+        "chi2_p_value": 0.0
+      },
+      {
+        "dimension": "学历层次",
+        "column": "name_education_type",
+        "chi2_p_value": 2.4476812052198174e-219
+      },
+      {
+        "dimension": "是否有房产",
+        "column": "flag_own_realty",
+        "chi2_p_value": 0.0006681470317545887
+      }
+    ]
+  },
+  "models": [
+    {
+      "model": "WOE_Logistic_Scorecard",
+      "selected_features_cnt": 31,
+      "train_auc": 0.7491524894551227,
+      "test_auc": 0.7512274573897434,
+      "test_ks": 0.37859837925224,
+      "test_brier": 0.0684883302444175,
+      "top10_lift": 3.2564269509391295,
+      "top20_bad_capture": 0.5063444108761329,
+      "train_test_psi": 0.0001589281900502941
+    },
+    {
+      "model": "LightGBM",
+      "selected_features_cnt": 54,
+      "train_auc": 0.8117929026096875,
+      "test_auc": 0.7731179097718127,
+      "test_ks": 0.41436955643767215,
+      "test_brier": 0.06662949187430399,
+      "top10_lift": 3.6592008471591826,
+      "top20_bad_capture": 0.5510574018126888,
+      "train_test_psi": NaN
+    }
+  ],
+  "strategy": {
+    "assumptions": {
+      "interest_yield": 0.14,
+      "lgd": 0.65,
+      "op_cost_per_loan": 500.0
+    },
+    "optimal_cutoff": 530,
+    "optimal_approval_rate": 0.8528689657415085,
+    "optimal_approved_bad_rate": 0.05467647843825066,
+    "optimal_bad_capture_rate": 0.42235649546827797,
+    "optimal_net_profit": 3138324670.4750004,
+    "baseline_all_pass_bad_rate": 0.08072776937710356,
+    "baseline_lowest_cutoff_profit": 2998261861.1950006,
+    "profit_improvement_vs_no_cutoff": 140062809.27999973
+  }
+}

@@ -1,0 +1,11 @@
+{
+  "raw_application_rows": 307511,
+  "raw_distinct_customers": 307511,
+  "mart_rows": 307511,
+  "mart_distinct_customers": 307511,
+  "raw_target_sum": 24825,
+  "mart_target_sum": 24825,
+  "row_count_match": true,
+  "primary_key_unique": true,
+  "target_sum_match": true
+}

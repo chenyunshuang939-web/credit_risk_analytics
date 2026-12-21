@@ -1,0 +1,23 @@
+# 敏感配置与本地环境
+.env
+.venv/
+venv/
+__pycache__/
+*.pyc
+.idea/
+.pytest_cache/
+
+# 原始大文件与临时数据（不提交 Git，README 附 Kaggle 下载指引）
+data/raw/*.csv
+data/raw/*.zip
+data/sample/*.csv
+*.duckdb
+*.sqlite
+*.db
+
+# 运行产出的大体积中间宽表（保留报告、图表、模型汇总与看板截图）
+outputs/feature_mart.parquet
+outputs/feature_mart.csv
+outputs/test_predictions.csv
+.DS_Store
+*.log

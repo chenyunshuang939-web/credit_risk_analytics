@@ -1,0 +1,14 @@
+pandas>=2.2,<3
+numpy>=1.26,<3
+scipy>=1.12,<2
+scikit-learn>=1.4,<2
+lightgbm>=4.3,<5
+shap>=0.45,<1
+matplotlib>=3.8,<4
+plotly>=5.20,<6
+streamlit>=1.35,<2
+psycopg2-binary>=2.9,<3
+pymysql>=1.1,<2
+SQLAlchemy>=2.0,<3
+python-dotenv>=1.0,<2
+duckdb>=1.0,<2
